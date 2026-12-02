@@ -34,13 +34,14 @@ export const WHITE_WILLOW: Game = {
   title: 'White Willow',
   pitch:
     "A 2D puzzle game where the player runs a witch's herb shop and brews the right potion for each sick villager, while a witch hunter watches.",
-  credit: 'Team game. I am one of the artists.',
+  credit: 'Team game. I am one of the artists. Out now on the Mac App Store, where it reached No. 1 in Role-Playing.',
   facts: [
     ['Role', 'Artist'],
     ['Team', 'Kuwa Kuwi'],
     ['Tools', 'Procreate, Figma, Lottie'],
     ['Platform', 'macOS'],
-    ['Status', 'In development'],
+    ['Status', 'Available on the Mac App Store'],
+    ['Chart', 'No. 1 in Role-Playing, Mac App Store'],
   ],
   role: 'I made the assets for some of the herbs, the female character, the herb shop and the background. In Figma I animate scenes, like the camera pan down to the shop, and I use Lottie to add motion to certain assets. I also look for a suitable soundtrack and SFX to support White Willow. The game is inspired by Papers, Please and Strange Horticulture.',
 }

@@ -16,6 +16,34 @@ export function WhiteWillow() {
       />
       <RoleAndFacts game={WHITE_WILLOW} />
 
+      <section aria-labelledby="launch-h">
+        <h2 id="launch-h">Out on the Mac App Store</h2>
+        <div className="idea">
+          <div>
+            <p className="lede">
+              White Willow is now available on the Mac App Store. After launch it reached No. 1 in the Role-Playing
+              chart and No. 1 in Top Free Apps, ahead of DREDGE and Wuthering Waves.
+            </p>
+            <Sheet
+              name="ww-appstore-page"
+              alt="Mac App Store listing for White Willow: Puzzle, age rating 9+, Chart No. 1 in Role-Playing, English, 424.9 MB"
+              width={1524}
+              height={540}
+              tilt={-0.5}
+              caption="The App Store listing: No. 1 in Role-Playing"
+            />
+          </div>
+          <Sheet
+            name="ww-appstore-chart"
+            alt="Mac App Store Top Free Apps chart with White Willow at number 1, DREDGE at 2 and Wuthering Waves at 3"
+            width={790}
+            height={770}
+            tilt={1}
+            caption="Top Free Apps, No. 1"
+          />
+        </div>
+      </section>
+
       <section aria-labelledby="herbs-h">
         <h2 id="herbs-h">From line to colour</h2>
         <p className="lede">Each herb starts as line art, then gets painted. This is the cinnamon bundle.</p>
@@ -65,6 +93,63 @@ export function WhiteWillow() {
             height={1308}
             className="tall"
             caption="Character line art"
+          />
+        </div>
+        <div className="scatter">
+          <Sheet
+            name="ww-chamomile"
+            alt="Painting of a chamomile flower and bud on a feathery green stem"
+            width={1000}
+            height={1013}
+            tilt={-1}
+            caption="Chamomile"
+          />
+          <Sheet
+            name="ww-cloves"
+            alt="Painting of four dried cloves"
+            width={1200}
+            height={800}
+            tilt={1.5}
+            caption="Cloves"
+          />
+          <Sheet
+            name="ww-elderflower"
+            alt="Painting of a cluster of cream elderflowers with green leaves"
+            width={1100}
+            height={836}
+            tilt={-1.5}
+            caption="Elderflower"
+          />
+        </div>
+      </section>
+
+      <section aria-labelledby="heroine-h">
+        <h2 id="heroine-h">The female character</h2>
+        <p className="lede">Three versions of the female character, from tidy shopkeeper to worn after a long day.</p>
+        <div className="scatter">
+          <Sheet
+            name="ww-girl-braid"
+            alt="Painted young woman with long brown hair in a side braid, wearing a cream blouse, green laced bodice and rust skirt"
+            width={820}
+            height={1544}
+            tilt={-1}
+            caption="Green bodice"
+          />
+          <Sheet
+            name="ww-girl-apron"
+            alt="Painted young woman with a half ponytail, hands clasped, wearing an olive dress, orange apron and boots"
+            width={700}
+            height={1493}
+            tilt={1}
+            caption="Apron and boots"
+          />
+          <Sheet
+            name="ww-girl-satchel"
+            alt="Painted young woman with curly auburn hair, a stained apron over a green skirt, holding a small cloth pouch"
+            width={700}
+            height={1493}
+            tilt={-1.5}
+            caption="With a herb pouch"
           />
         </div>
       </section>
